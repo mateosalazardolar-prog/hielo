@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hielo de calidad para tus bebidas, eventos y negocios.">
+  <title>FREEZY | Hielo de calidad</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#inicio" aria-label="FREEZY inicio"><span class="brand-mark">❄</span><span>FREEZY<small>HIELO & FRESCURA</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+    <nav id="nav">
+      <span id="systemStatus" class="system-status checking" role="status" aria-live="polite">
+        <span class="system-status-dot"></span>
+        <span class="system-status-text">Verificando sistema...</span>
+      </span>
+      <a href="#inicio" class="nav-link active">Inicio</a>
+      <a href="#productos" class="nav-link">Productos</a>
+      <a href="#nosotros" class="nav-link">Nosotros</a>
+      <a href="#contacto" class="nav-link">Contacto</a>
+      <a href="#pedido" class="nav-cta">Realizar pedido <span>→</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero section">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="dot"></span> FRESCURA QUE SE SIENTE</span>
+        <h1>El toque frío<br>que tu día <em>necesita.</em></h1>
+        <p>Hielo de calidad, preparado para acompañar tus bebidas, eventos y negocios. Frescura confiable, justo cuando la necesitas.</p>
+        <div class="hero-actions"><a class="button primary" href="#productos">Ver productos <span>→</span></a><a class="button secondary" href="#contacto">Contáctanos</a></div>
+        <div class="hero-proof"><span class="proof-icon">✦</span><span><b>Calidad y frescura</b><small>Para cada ocasión</small></span><span class="proof-divider"></span><span><b>Atención cercana</b><small>Pedidos fáciles</small></span></div>
+      </div>
+      <div class="hero-art">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="ice-cube cube-back"></div><div class="ice-cube cube-main"><span>❄</span></div>
+        <div class="ice-cube cube-small"></div>
+        <div class="floating-tag"><span>❄</span><div><b>100% frescura</b><small>En cada bolsa</small></div></div>
+        <div class="art-caption">FRÍO · LIMPIO · CONFIABLE</div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span>❄</span><p><b>Frescura garantizada</b><small>Calidad en cada entrega</small></p></div>
+      <div><span>◈</span><p><b>Para toda ocasión</b><small>Hogar, eventos y negocios</small></p></div>
+      <div><span>↗</span><p><b>Pedido sencillo</b><small>Solicita en pocos pasos</small></p></div>
+    </section>
+
+    <section id="productos" class="section products-section">
+      <div class="section-heading"><div><span class="eyebrow">NUESTROS PRODUCTOS</span><h2>El hielo ideal para<br><em>cada momento.</em></h2></div><p>Encuentra la presentación que necesitas. Selecciona tus productos y arma tu pedido.</p></div>
+      <div id="productGrid" class="product-grid"><div class="loading">Cargando productos...</div></div>
+    </section>
+
+    <section id="nosotros" class="about section">
+      <div class="about-visual"><div class="about-circle">❄</div><span class="about-stamp">FRESCURA<br>EN CADA<br>CUBO</span></div>
+      <div class="about-copy"><span class="eyebrow">CONÓCENOS</span><h2>Más que hielo,<br><em>frescura para compartir.</em></h2><p>En FREEZY trabajamos para ofrecer una solución práctica y confiable de hielo para hogares, comercios y eventos. Queremos que cada pedido llegue con la calidad y atención que esperas.</p><a class="text-link" href="#contacto">Hablemos de tu pedido <span>→</span></a></div>
+    </section>
+
+    <section id="pedido" class="order-section section">
+      <div class="order-intro"><span class="eyebrow">COMPRA FÁCIL</span><h2>Haz tu pedido<br><em>en unos pasos.</em></h2><p>Completa tus datos y selecciona los productos. Nuestro equipo podrá contactarte para confirmar disponibilidad y entrega.</p><div class="order-note">ⓘ El envío y la forma de pago se coordinan al confirmar el pedido.</div></div>
+      <form id="orderForm" class="order-form">
+        <h3>Datos del pedido</h3>
+        <div class="form-grid"><label>Nombre completo<input name="name" required placeholder="Tu nombre"></label><label>Teléfono / WhatsApp<input name="phone" required placeholder="Ej. 70000000"></label></div>
+        <label>Dirección de entrega<input name="address" required placeholder="Zona, calle y referencia"></label>
+        <label>Productos y cantidades <span class="hint">(agrégalos desde la sección Productos)</span><div id="cartItems" class="cart-items">Aún no agregaste productos.</div></label>
+        <label>Nota adicional <textarea name="notes" rows="3" placeholder="Fecha, horario u otra indicación (opcional)"></textarea></label>
+        <div class="form-total"><span>Total estimado</span><b id="cartTotal">Bs 0</b></div>
+        <button class="button primary submit-button" type="submit">Enviar pedido <span>→</span></button>
+        <p id="formMessage" class="form-message" role="status"></p>
+      </form>
+    </section>
+
+    <section id="contacto" class="contact section">
+      <div><span class="eyebrow">ESTAMOS PARA AYUDARTE</span><h2>¿Listo para<br><em>refrescar tu día?</em></h2><p>Comunícate con nosotros para consultas, pedidos grandes o atención a negocios.</p></div>
+      <div class="contact-card"><span class="contact-icon">✉</span><div><small>ESCRÍBENOS</small><b>Atención al cliente</b><p>Agrega aquí tu número de WhatsApp y correo empresarial.</p></div><a href="#pedido" class="button light">Hacer un pedido →</a></div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#inicio"><span class="brand-mark">❄</span><span>FREEZY<small>HIELO & FRESCURA</small></span></a><p>© <span id="year"></span> FREEZY. Todos los derechos reservados.</p><a href="#inicio">Volver arriba ↑</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>
